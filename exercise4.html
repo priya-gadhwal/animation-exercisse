@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation exercise</title>
+    <style>
+        .container{
+            height: 70vh;
+            background-color: blue;
+            position: relative;
+
+        }
+        .box{
+            height: 70px;
+            width: 70px;
+            left: 0;
+            bottom: 0;
+            background-color: red;
+            border-radius: 60px;
+            position: absolute;
+            /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+            animation: animationX 3s  linear  infinite, animationY 1s ease-out infinite alternate;
+            
+        }
+        @keyframes animationX{
+            from{
+              left: 0;
+            }
+            to{
+               left: 100%;
+            }
+
+        }
+          @keyframes animationY{
+            from{
+               bottom: 0;
+            }
+            to{
+               bottom: 100%;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"></div>
+    </div>
+</body>
+</html>
